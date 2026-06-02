@@ -1,0 +1,26 @@
+# --- Private values & data (never published) ---
+.env
+
+# Raw exports, intermediates, results, caches — all local-only.
+data/
+
+# Processed deliverables, design notes, prior snapshots (v0/v1).
+results/
+
+# Superseded / one-off scripts kept locally for reference.
+archive/
+
+# Safety net: never publish rendered deliverables anywhere.
+*.html
+
+# Real, PII-bearing versions of the manual identity scripts.
+# Public templates are committed as *.example.py — copy and fill in your own.
+scripts/relink_people.py
+scripts/registry_editor.py
+
+# --- Editor / tooling / caches ---
+.claude/
+*.log
+__pycache__/
+*.pyc
+.DS_Store

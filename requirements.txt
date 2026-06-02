@@ -1,0 +1,2 @@
+# Live pipeline dependency. The connectors are pure standard library.
+requests
